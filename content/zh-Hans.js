@@ -1,7 +1,7 @@
 /* 简体中文文案。改文字只动这个文件，不碰代码。 */
 window.CONTENT = window.CONTENT || {};
 window.CONTENT["zh-Hans"] = {
-  nav:   { home:"首页", features:"功能", pricing:"价格", changelog:"更新", support:"支持", download:"下载" },
+  nav:   { brand:"墨水猴", home:"首页", features:"功能", pricing:"价格", changelog:"更新", support:"支持", download:"下载" },
   hero:  { h:"打开就是上次那一页", sub:"其余的我们替你想好了。",
            hint:"点哪儿，亮哪儿", issue:"創刊號 · No.01",
            name:"墨水猴", plat:"Mac 漫画阅读器", cta:"Mac App Store" },

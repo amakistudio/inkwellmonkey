@@ -1,7 +1,7 @@
 /* English copy. Edit text here only — never in the code. */
 window.CONTENT = window.CONTENT || {};
 window.CONTENT["en"] = {
-  nav:   { home:"Home", features:"Features", pricing:"Pricing", changelog:"Changelog", support:"Support", download:"Download" },
+  nav:   { brand:"Inkwell Monkey", home:"Home", features:"Features", pricing:"Pricing", changelog:"Changelog", support:"Support", download:"Download" },
   hero:  { h:"Opens to the page you left.", sub:"We've thought through the rest.",
            hint:"Point anywhere. It lights up.", issue:"First issue \u00b7 No.01",
            name:"Inkwell Monkey", plat:"Comic & manga reader for Mac", cta:"Mac App Store" },

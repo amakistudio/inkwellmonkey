@@ -58,11 +58,17 @@ html[lang="en"] .lede{max-width:56ch}
 
 /* ============ 导航：浮动胶囊 ============ */
 .nav{position:fixed;z-index:60;left:50%;top:34px;transform:translateX(-50%);
-  display:flex;align-items:center;gap:4px;padding:5px 5px 5px 14px;
+  display:flex;align-items:center;gap:4px;padding:5px 5px 5px 5px;
   border-radius:999px;background:rgba(13,11,10,.82);
   -webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);
   box-shadow:0 10px 30px -12px rgba(0,0,0,.6), inset 0 .5px 0 rgba(255,245,230,.1);
   font-size:13.5px;max-width:calc(100vw - 24px)}
+.nav .brand{display:flex;align-items:center;gap:7px;padding:5px 10px 5px 6px;
+  color:var(--paper);font-weight:600;letter-spacing:.01em}
+.nav .brand:hover{color:#fff}
+.nav .brand img{width:21px;height:21px;display:block;flex:none;border-radius:5px}
+.nav .brand b{font-weight:inherit}
+@media (max-width:620px){.nav .brand b{display:none}.nav .brand{padding:5px 2px 5px 4px}.nav .brand img{width:19px;height:19px}}
 .nav a{color:#A8A096;text-decoration:none;padding:7px 11px;border-radius:999px;white-space:nowrap;
   transition:color .25s var(--ease)}
 .nav a:hover,.nav a[aria-current]{color:var(--paper)}
@@ -70,7 +76,7 @@ html[lang="en"] .lede{max-width:56ch}
   display:flex;align-items:center;gap:6px}
 .nav .dl:hover{color:var(--ink);background:#fff}
 .nav .dl svg{width:13px;height:13px}
-.nav .lang{margin-left:2px;color:#6E675C;font-size:12px;padding:7px 9px;cursor:pointer;
+.nav .lang{margin-left:2px;color:#6E675C;font-size:12px;padding:7px 9px;cursor:pointer;white-space:nowrap;
   background:none;border:0;font-family:inherit}
 .nav .lang:hover{color:var(--paper)}
 @media (max-width:720px){.nav a:not(.dl){padding:7px 8px;font-size:12.5px}
