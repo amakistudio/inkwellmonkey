@@ -1,0 +1,37 @@
+/* English copy. Edit text here only — never in the code. */
+window.CONTENT = window.CONTENT || {};
+window.CONTENT["en"] = {
+  nav:   { home:"Home", features:"Features", pricing:"Pricing", changelog:"Changelog", support:"Support", download:"Download" },
+  hero:  { h:"Opens to the page you left.", sub:"We've thought through the rest.",
+           hint:"Point anywhere. It lights up.", issue:"First issue \u00b7 No.01",
+           name:"Inkwell Monkey", plat:"Comic & manga reader for Mac", cta:"Mac App Store" },
+  claim: { a:"They hand you a toolbox.", b:"We hand you a book." },
+  lib:   { h:"One place, and that's the library",
+           p:"Other readers open by asking what these files are, where they live, and how to get more in. We ask something else — where you are in them.",
+           them:"Their top-level tabs", us:"Our four views",
+           themList:["Reading","Browse","Tags","Import"], usList:["All","Reading","New","Finished"],
+           note:"Three of the four are states, not categories." },
+  spot:  { h:"A thousand books, one under the lamp",
+           p:"A few thousand covers at once, and you read none of them. Turn on the lamp: the library dims, and one book stays lit.",
+           tip:"Move your cursor over the shelf" },
+  files: { h:"Your files never move",
+           p:"Nothing is relocated, renamed, or copied into a library you can't open yourself. Your folders look the same after reading as before.",
+           items:["Originals stay put","Nothing is written into them","Uninstall and your books remain"] },
+  ai:    { h:"Even the bad scans",
+           p:"Fifteen-year-old rips, the ones you shot with a phone \u2014 blown up they are all noise. Turn enhancement on and the linework comes back clean enough to read. It runs on your Mac. Nothing is uploaded." },
+  phil:  { h:"None of this is your job",
+           p:"Where the book lives, how it sorts, the page you were on, single or double, left-to-right or right-to-left \u2014 it is already right when you open it. We would rather give you one less choice and get you reading a page sooner." },
+  fmt:   { h:"Reads whatever you have", p:"However it's packed, wherever it sits." },
+  price: { h:"Buy once. Mac updates stay free.",
+           trial:"Free to download, 7 days of everything",
+           early:"Early price", till:"through 31 Dec 2026", after:"$14.99 after",
+           note:"Buy the Mac version once and every later Mac update is included." },
+  faq:   { h:"Questions", items:[
+           ["Will it touch my comic files?","No. We read, never write. Files stay where they are, named as they are."],
+           ["Which formats?","CBZ, CBR, 7z, PDF, EPUB, and plain folders of images."],
+           ["Books on an external drive or NAS?","Yes. If the system can mount it, we can read it."],
+           ["What happens after the trial?","The first 20 books you added stay readable, 500 pages each. The rest needs the full version."],
+           ["Is there an iPad or iPhone version?","In progress. This is the Mac version; mobile is a separate product."]] },
+  foot:  { changelog:"Changelog", support:"Support", privacy:"Privacy", contact:"Contact",
+           studio:"Amaki Studio", rights:"All rights reserved" }
+};

@@ -1,0 +1,57 @@
+/* ============================================================
+   tokens.css —— 全站的颜色、字体、间距都在这里
+   改字体、改配色、改间距，只动这一个文件。
+   ============================================================ */
+:root{
+  /* ---- 纸与墨 ---- */
+  --paper:        #FAEEDC;   /* 和纸 */
+  --paper-deep:   #F2E4CE;   /* 深一度的纸，用来分带 */
+  --paper-edge:   #E3D5BB;   /* 纸的折边、分隔线 */
+  --ink:          #0B0908;   /* 墨 */
+  --ink-soft:     #3A342C;   /* 淡墨，正文 */
+  --ink-faint:    #7D7466;   /* 更淡，次要信息 */
+
+  /* ---- 墨与光：三个值全部取自产品源码，别在别处另起一个黑 ---- */
+  --sumi:         #080909;   /* 墨。SpotlightAmbience.dark = rgb(.031,.035,.043) */
+  --lamp:         #FFDEB0;   /* 灯。SpotlightAmbience.warm() = rgb(1,.87,.69) */
+  --washi:        #FAEEDC;   /* 和纸。GridInk.washi */
+  --room:         var(--sumi);      /* 页脚用的黑 = 首屏的黑，全站只有一个黑 */
+
+  /* ---- 朱印：全站唯一的彩色 ---- */
+  --seal:         #C3272B;
+
+  /* ---- 字 ---- */
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --song: "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", "STSong", serif;
+
+  /* ---- 字号：四度音阶 1.333 ---- */
+  --t-xs:  12.5px;
+  --t-s:   14px;
+  --t-b:   16px;
+  --t-m:   clamp(1.15rem, 1.7vw, 1.4rem);
+  --t-l:   clamp(1.55rem, 2.9vw, 2.1rem);
+  --t-xl:  clamp(2.1rem, 4.4vw, 3.1rem);
+  --t-2xl: clamp(2.7rem, 6.6vw, 5rem);
+
+  /* ---- 间距 ---- */
+  --gut:   clamp(22px, 5vw, 56px);     /* 页面左右留白 */
+  --band:  clamp(66px, 9vh, 116px);   /* 版块之间 */
+  --rule:  1px solid var(--paper-edge);
+
+  /* ---- 底图：换背景只动这四行 ---- */
+  --tex-paper:    url("../img/paper_light_tile.jpg");
+  --tex-paper-dk: url("../img/paper_dark_tile.jpg");
+  --tex-wave:     url("../img/seigaiha_light_tile.jpg");
+  --tex-wave-dk:  url("../img/seigaiha_dark_tile.jpg");
+  --tex-size:     260px;
+  /* ---- 光：换灯光只动这几行 ---- */
+  --lit-pool:  url("../img/glow_pool.png");
+  --lit-cone:  url("../img/glow_cone.png");
+  --lit-grain: url("../img/light_grain.png");
+  --lit-vig:   url("../img/vignette.png");
+
+  --wrap:  1180px;
+  --read:  38ch;                        /* 正文行长上限 */
+
+  --ease:  cubic-bezier(.22,.72,.2,1);
+}
